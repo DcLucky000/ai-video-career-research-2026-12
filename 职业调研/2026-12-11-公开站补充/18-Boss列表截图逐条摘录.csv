@@ -1,0 +1,186 @@
+﻿id,截图路径,检索城市,检索词,岗位原名,公司,标薪原文,卡片城市地址,能否判断AI视频相关,排除原因_非可投样本,看不清备注,截图内去重主键是否首次,重复来源截图,与Boss30重叠,与附件76重叠,计入可投样本
+S001,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,AI储备制作人（双休）,长春市雨哲网络科技,7-11K,北京·朝阳区,是,,,是,,,,是
+S002,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,兼职销售（AI视频制作推...）,中宇鑫科技,100-300元/天,北京·朝阳区·大望路,否,兼职按天;销售,标题截断,是,,,,否
+S003,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,AI视频制作,猿辅导,2000-2500元/月,北京·朝阳区·望京,是,低月薪疑似兼职口径,,是,,,,否
+S004,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,兼职AI短视频制作,北京空陆视觉,25-30元/时,北京·海淀区·苏州桥,是,兼职按时,,是,,,,否
+S005,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,ai漫剧制作师,广州八壳科技有限公司,12-20K,北京·西城区·德胜门,是,,,是,,,附件重叠:八壳|AI漫剧制作师,是
+S006,/workspace/boss-apply/boss-bj-aivideo-制作-list-top-2026-11-26.png,北京,AI视频制作,AI精品短剧制作·远程兼...,北京露喜发科技,2000-3000元/月,北京·朝阳区·奥运村,是,兼职远程,标题截断,是,,,,否
+S007,/workspace/boss-apply/boss-bj-AIGC视频-list-2026-11-26.png,北京,AIGC视频,视频标注-AIGC创作专家,成都小咖邦智能科技,13-18K,北京·朝阳区·高碑店,否,标注评测非制作,,是,,,,否
+S008,/workspace/boss-apply/boss-bj-AIGC视频-list-2026-11-26.png,北京,AIGC视频,AIGC视频生成设计实习生,中电信人工智能公司,200-250元/天,北京·西城区·西直门,是,实习;按天,,是,,,,否
+S009,/workspace/boss-apply/boss-bj-AIGC视频-list-2026-11-26.png,北京,AIGC视频,AIGC创作者,一帧未来,7-12K,北京·朝阳区·大山子,是,,,是,,,,是
+S010,/workspace/boss-apply/boss-bj-AIGC视频-list-2026-11-26.png,北京,AIGC视频,AIGC生成师,蓝色舆义,10-15K,北京·朝阳区·望京,是,,,是,,,,是
+S011,/workspace/boss-apply/boss-bj-AIGC视频-list-2026-11-26.png,北京,AIGC视频,AIGC短剧生成师,,8-12K,,是,,公司与城市看不清/截断,是,,,,是
+S012,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI视频内容标注评测 | 节假日休,北京鱼伽企企服务,7-11K,北京,否,标注评测非制作,,是,,,,否
+S013,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI视频生成,贝壳找房,25-40K·16薪,北京·海淀区·上地,是,,,是,,,,是
+S014,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI 视频效果评测工程师,某大型知名互联网公司,15-30K,北京,否,评测工程师;猎头,,是,,,,否
+S015,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,字节跳动-AI训练师影视视频PE检测...,普维多,7-11K,北京·昌平区·天通苑,否,训练师/检测非制作,标题截断,是,,,,否
+S016,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI 剧导演,点赞传播,20-30K,北京·朝阳区·高碑店,是,,,是,,,,是
+S017,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI漫剧视频制作,北京正元合一科技,8-13K,北京·大兴区·亦庄,是,,,是,,,,是
+S018,/workspace/boss-apply/boss-bj-AI视频-list-2026-11-26.png,北京,AI视频,AI 产品销售 (短视频素材+AI系统...,,6-10K,,否,销售,公司城市看不清,是,,,,否
+S019,/workspace/boss-apply/boss-bj-AI短剧-list-2026-11-26.png,北京,AI短剧,AI短剧 客户审核 底薪9000,北京长丰迅展科技有限公司,13-26K,北京,否,客户审核/获客非制作,,是,,,,否
+S020,/workspace/boss-apply/boss-bj-AI短剧-list-2026-11-26.png,北京,AI短剧,AI编导/AI制作/AI短剧,南京巨鲨网络科技,10-15K,南京·浦口区·江浦,是,卡片城市非检索城北京,,是,boss-nj-AI短剧-list-top-2026-11-26.png,,,否
+S021,/workspace/boss-apply/boss-bj-AI短剧-list-2026-11-26.png,北京,AI短剧,AI短剧/AI漫剧创作专员,北京现竹科技有限公司,4-9K,济南·历城区,是,卡片城市非北京,,是,,,,否
+S022,/workspace/boss-apply/boss-bj-AI短剧-list-2026-11-26.png,北京,AI短剧,AI短剧（0基础可带）,洛阳曦慕雪文化,3-8K,洛阳·洛龙区·关林,是,卡片城市非北京,,是,,,,否
+S023,/workspace/boss-apply/boss-bj-AI短剧-list-2026-11-26.png,北京,AI短剧,AI短剧,河南都丰网络,6-10K,郑州·中原区·高新区,是,卡片城市非北京,,是,,,,否
+S024,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,AIGC生成师,蓝色光标,10-15K,北京·朝阳区·望京,是,,,是,,,,是
+S025,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,AIGC视频制作,龙牙战术,12-24K,北京·朝阳区·亚运村,是,,,是,,,,是
+S026,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,AIGC短视频内容生产工程师,长青基石,12-20K,北京·昌平区·北七家,是,,,是,,,,是
+S027,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,AIGC视觉与内容策划实习生,北京千曙科技有限公司,180-200元/天,北京·海淀区·上地,是,实习;按天,,是,,,,否
+S028,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,AIGC内容运营,,12-20K·14薪,,否,内容运营,公司城市截断,是,,,,否
+S029,/workspace/boss-apply/boss-bj-AIGC内容-list-2026-11-26.png,北京,AIGC内容,大量招聘Aigc接纳小白,北京元气朵朵科技,10-14K,北京·海淀区,待核,详情可见但偏提示词图文;视频制作待核,左栏未完整显示该卡,是,,,,待核
+S030,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,急招！AI游戏买量视频 | 懂AI生成...,上海嘉驰信息技术咨询,15-18K,上海·徐汇区·漕河泾,是,,标题截断,是,boss-sh-AI视频-list-top-2026-11-26.png,Boss30重叠:上海嘉驰信息技术咨询有限公司|急招！AI游戏买量视频｜懂AI生成｜节奏快|15-18K; Boss30重叠:大连浮点科技有限公司上海分公司|游戏AI视频设计|17-22K; Boss30重叠:上海元主角数字科技有限公司|Ai漫剧制作人|20-21K; Boss30重叠:北京星河觉醒智能科技有限公司|AIGC素材创意制作（视频方向）|15-25K·15薪; Boss30重叠:盛趣信息技术（上海）有限公司|AI美宣视频制作|15-25K; Boss30重叠:上海造梦师网络科技有限公司|短视频编导（AI视频方向）|15-20K,,是
+S031,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,AI视频制作,福佳贤饰设计,8-10K,上海·徐汇区·龙华,是,,,是,,,,是
+S032,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,ai视频制作（医疗科普方向）,上海和威尔健康服务,7-8K,上海·黄浦区,是,,地址截断,是,,,,是
+S033,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,AI 漫剧内容合伙人,上海时柘影视传媒,100-1000元/天,上海·嘉定区·马陆,是,按天,,是,,,,否
+S034,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,游戏ai创意视频制作,纬致科技北京,12-18K,上海·闵行区·虹桥,是,,,是,,,,是
+S035,/workspace/boss-apply/boss-sh-aivideo-制作-list-top-2026-11-26.png,上海,AI视频制作,音视频标注（AI训练师）,北京外企德科人力...,13-20K·13薪,上海·浦东新区·临港,否,标注训练师非制作,公司名截断,是,,,,否
+S036,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,AI漫剧/AIGC影视课程培训讲师,禤熙影视,10-15K,上海,是,培训讲师岗(可制作但非纯制作),,是,,,,否
+S037,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,AIGC视频制作,萌露游戏,10-15K,上海·宝山区·共富,是,,,是,,,,是
+S038,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,AIGC内容创作设计师,大众联合发展,7-12K·13薪,上海·嘉定区·安亭,是,,,是,boss-sh-AIGC视频-list-top-2026-11-26.png,,,是
+S039,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,AIGC 创意剪辑师,上海熙曼商贸,7-12K,上海·松江区·九亭,是,,,是,,,,是
+S040,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,AIGC素材创意制作（视频...,星河燃灯,15-25K·15薪,上海·徐汇区·漕河泾,是,,标题截断,是,,Boss30重叠:北京星河觉醒智能科技有限公司|AIGC素材创意制作（视频方向）|15-25K·15薪,,是
+S041,/workspace/boss-apply/boss-sh-AIGC内容-list-top-2026-11-26.png,上海,AIGC内容,视频AIGC内容创作,上海友兰科技,10-15K,上海·嘉定区·江桥,是,,,是,,,,是
+S042,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AI漫剧/AIGC影视课程培训讲师,禤影影视,10-15K,上海,是,培训讲师岗,公司写法与AIGC内容词截图不一致,是,,,,否
+S043,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AIGC视频,冠域达,10-15K,上海·徐汇区·漕河泾,是,,,是,,,,是
+S044,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AIGC视频制作,萌蹦游戏,10-15K,上海·宝山区·共富,是,,公司写法与AIGC内容词截图不一致,是,,,,是
+S045,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AIGC内容创作设计师,大众联合发展,7-12K·13薪,上海·嘉定区·安亭,是,,,否,boss-sh-AIGC内容-list-top-2026-11-26.png,,,否(重复)
+S046,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AIGC视频设计师(游戏买量方向)...,纬致科技北京,11-19K,上海·闵行区·虹桥,是,,标题截断,是,,Boss30重叠:上海嘉驰信息技术咨询有限公司|急招！AI游戏买量视频｜懂AI生成｜节奏快|15-18K,,是
+S047,/workspace/boss-apply/boss-sh-AIGC视频-list-top-2026-11-26.png,上海,AIGC视频,AIGC课程销售（无经验/五险一金）,励炫,12-16K,上海·徐汇区·漕河泾,否,销售,,是,,,,否
+S048,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,急招！AI游戏买量视频 | 懂AI生成...,上海嘉驰信息技术咨询,15-18K,上海·徐汇区·漕河泾,是,,标题截断,否,boss-sh-aivideo-制作-list-top-2026-11-26.png,Boss30重叠:上海嘉驰信息技术咨询有限公司|急招！AI游戏买量视频｜懂AI生成｜节奏快|15-18K; Boss30重叠:大连浮点科技有限公司上海分公司|游戏AI视频设计|17-22K; Boss30重叠:上海元主角数字科技有限公司|Ai漫剧制作人|20-21K; Boss30重叠:北京星河觉醒智能科技有限公司|AIGC素材创意制作（视频方向）|15-25K·15薪; Boss30重叠:盛趣信息技术（上海）有限公司|AI美宣视频制作|15-25K; Boss30重叠:上海造梦师网络科技有限公司|短视频编导（AI视频方向）|15-20K,,否(重复)
+S049,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,AI漫剧/AIGC影视课程培训讲师,福利影视,10-15K,上海,是,培训讲师岗,公司写法与另两词截图不一致,是,,,,否
+S050,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,AI短视频引流数据 有食宿,志普,15-30K,上海·浦东新区,否,引流销售向,地址截断,是,,,,否
+S051,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,AI短视频广告引流数据 月薪1100...,融鼎诺,20-30K,上海·浦东新区,否,引流销售向,标题地址截断,是,,,,否
+S052,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,AI短视频广告引流数据 月薪1100...,畅易融,10-15K,上海·浦东新区,否,引流销售向,标题地址截断,是,,,,否
+S053,/workspace/boss-apply/boss-sh-AI视频-list-top-2026-11-26.png,上海,AI视频,AI短视频广告引流数据 月薪1100...,上海梅清瑞商务咨询,10-15K,上海·浦东新区,否,引流销售向,标题地址截断,是,,,,否
+S054,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,AIGC视频制作,星曜探创文化,10-15K,深圳,是,,,是,,,,是
+S055,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,AI漫剧短剧二创后期制作,深圳市辰星引力文...,6-11K,深圳,是,,公司名截断,是,,,,是
+S056,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,AI 漫剧编剧,时月传媒文化有限公司,12-20K,深圳·龙岗区·横岗,是,,,是,boss-sz-AI视频-list-top-2026-11-26.png,,,是
+S057,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,AI 数字人制作师,深圳金浦数码信息技术,5000-30000元/月,深圳·福田区·皇岗,是,,,是,,,,是
+S058,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,网络兼职/抖音ai视频制作,深圳市深通汇咨询管理,400-500元/周,深圳·龙华区·龙华,是,兼职按周,,是,,,,否
+S059,/workspace/boss-apply/boss-sz-aivideo-制作-list-top-2026-11-26.png,深圳,AI视频制作,AI短剧制作,深圳环球仕达科创,7-12K,深圳·龙岗区·大运,是,,,是,,,,是
+S060,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,AIGC视频制作,星曜琛创文化,10-15K,深圳,是,,公司写法与制作词截图不一致,是,boss-sz-AIGC内容-list-top-2026-11-26.png,,,是
+S061,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,AIGC账号内容运营,桀骁软件,7-11K,深圳·南山区·科技园,否,账号运营,,是,,,,否
+S062,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,AIGC编导,绘梦传媒,8-13K,深圳·龙华区·龙华,是,,,是,boss-sz-AIGC内容-list-top-2026-11-26.png,,,是
+S063,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,AIGC视频制作 | AI影视制作,深圳市微企众科技,8-12K,深圳·南山区·科技园,是,,,是,boss-sz-AIGC内容-list-top-2026-11-26.png,,,是
+S064,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,GEO运营助理（AIGC内容方向）,合佑齿科,3-7K,深圳·福田区·华强北,否,运营助理,,是,,,,否
+S065,/workspace/boss-apply/boss-sz-AIGC视频-list-top-2026-11-26.png,深圳,AIGC视频,AIGC主管,国中数字集团,9-12K,深圳,待核,主管岗未标明视频制作,,是,boss-sz-AIGC内容-list-top-2026-11-26.png,,,待核
+S066,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,人工智能（AI）企业化落地·创业合作,深圳市创天际,15-30K,深圳·龙华区·龙华,否,创业合作/销售落地,,是,,,,否
+S067,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,AI 漫剧编剧,时月传媒文化有限公司,12-20K,深圳·龙岗区·横岗,是,,,否,boss-sz-aivideo-制作-list-top-2026-11-26.png,,,否(重复)
+S068,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,网络兼职/抖音ai视频创作,深圳市深通汇咨询管理,400-500元/周,深圳·龙华区·龙华,是,兼职按周,,是,,,,否
+S069,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,AI矩阵短视频运营,长沙乐韵颜赏生物医药,20-25K,深圳·南山区·科技园,否,矩阵运营,,是,,,,否
+S070,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,【AI/漫剧】视频剪辑,非凡传媒,7-12K,深圳,是,,,是,,,,是
+S071,/workspace/boss-apply/boss-sz-AI视频-list-top-2026-11-26.png,深圳,AI视频,AI视频工作流程工程师（ComfyUI-电...,玄岛,7-12K,深圳·宝安区·西乡,是,,标题截断,是,,,,是
+S072,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,AI短剧,深圳市罗湖区华华...,3-6K,深圳·龙岗区·平湖,是,在校/应届,公司名截断,是,,,,否
+S073,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,AI短剧（985/211）,赤子网络,8-10K,深圳,是,,,是,,,,是
+S074,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,AI短剧/AI教育类OPC合伙人,风行,100-300元/天,深圳·龙岗区·布吉,待核,按天;合伙人,,是,,,,待核
+S075,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山·新华区,是,卡片城市非深圳,地址截断,是,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否
+S076,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非深圳,地址截断,是,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否
+S077,/workspace/boss-apply/boss-sz-AI短剧-list-top-2026-11-26.png,深圳,AI短剧,短视频剪辑 AI短剧,湖北冰点娱乐有限公司,10-15K,孝感·孝南区·玉泉路,是,卡片城市非深圳,,是,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否
+S078,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,AIGC视频制作,星曜琛创文化,10-15K,深圳,是,,,否,boss-sz-AIGC视频-list-top-2026-11-26.png,,,否(重复)
+S079,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,AIGC编导,绘梦传媒,8-13K,深圳·龙华区·龙华,是,,,否,boss-sz-AIGC视频-list-top-2026-11-26.png,,,否(重复)
+S080,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,AIGC账号内容运营,微创软件,7-11K,深圳·南山区·科技园,否,账号运营,公司写法与AIGC视频词截图不一致,是,,,,否
+S081,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,CEO运营助理（AIGC内容方向）,合佑适科,3-7K,深圳·福田区·华强北,否,运营助理,,是,,,,否
+S082,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,AIGC视频制作 | AI影视制作,深圳市微企众科技,8-12K,深圳·南山区·科技园,是,,,否,boss-sz-AIGC视频-list-top-2026-11-26.png,,,否(重复)
+S083,/workspace/boss-apply/boss-sz-AIGC内容-list-top-2026-11-26.png,深圳,AIGC内容,AIGC主管,国中数字集团,9-12K,深圳,待核,主管岗未标明视频制作,,否,boss-sz-AIGC视频-list-top-2026-11-26.png,,,否(重复)
+S084,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,AI数字人视频制作（短视频方向）,杭州思渝聪慧教育咨询,30-50K,杭州·滨江区·长河,是,,公司名可能与Boss30忠渝敏慧为同一卡字形难辨,是,,Boss30重叠:杭州忠渝敏慧教育咨询有限公司|AI数字人视频制作（短视频方向）|30-50K,,是
+S085,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,AI视频描述/AI大模型训练师（戏剧...,昆仑时代,8-13K,杭州·临平区·九堡,否,训练师非制作,标题截断,是,,,,否
+S086,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,AI视频制作,杭州华是互娱国际科技,6-10K,杭州·余杭区·闲林,是,,,是,,,,是
+S087,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,会用ai制作科普类动画短视...,杭州市西湖区柑派...,50-100元/天,杭州·萧山区·宁围,是,按天,标题公司截断,是,,,,否
+S088,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,AI视频制作,小灿灿新媒体,9-14K,杭州·萧山区·西兴,是,,,是,,,,是
+S089,/workspace/boss-apply/boss-hz-aivideo-制作-list-top-2026-11-26.png,杭州,AI视频制作,中/高级AI制作师【base九堡】,嘉兴九州文化传媒,6-9K,杭州·上城区·九堡,是,"九州相关(站规婉拒对象,仍保留原始摘录)",,是,,,,否
+S090,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,AI短剧,杭州瀚滨贸易有限公司,6-9K,杭州·滨江区·西兴,是,在校/应届,,是,,,,否
+S091,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,AI视频生成师（AI短剧）,爱听基因人,5-7K,杭州,是,,公司名可能截断,是,,,,是
+S092,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,【AI短剧】AIGC内容工程师,震创光年,7-8K,杭州·西湖区·西溪,是,,,是,,,,是
+S093,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,AI短剧 副主编,副翰科技,15-25K,杭州·西湖区·西溪,是,,,是,,,,是
+S094,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,AI短剧,韩麦朵科技有限公司,6-10K,杭州·滨江区·长河,是,,,是,,,,是
+S095,/workspace/boss-apply/boss-hz-AI短剧-list-top-2026-11-26.png,杭州,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非杭州,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S096,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,AI漫剧制作员,广州桐心桐科技,4-7K,广州·白云区·嘉禾,是,,,是,,,,是
+S097,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,短视频剪辑师AI漫剧...,广州星羽数字传媒,5000-10000元/月,广州·白云区·三元里,是,,标题截断,是,,,,是
+S098,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,AI视频制作（AIGC漫剧）,广州澜光数字传媒,6-10K,广州·番禺区·大学城,是,,,是,,,,是
+S099,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,珠宝 AI 工具的内容制作（...,金玺珠宝文化公司,100-120元/时,广州,待核,按时,标题截断,是,,,,待核
+S100,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,AI漫剧制作,浩元传媒,4-9K,广州·白云区·嘉禾,是,,,是,,,,是
+S101,/workspace/boss-apply/boss-gz-aivideo-制作-list-top-2026-11-26.png,广州,AI视频制作,AI+新媒体运营+漫剧制作接受无经...,禾众集团,5-9K,广州·越秀区·北京路,待核,运营混岗;代招,标题截断,是,,,,待核
+S102,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI 短剧,大椰子传媒公司,11-22K,广州·天河区·东圃,是,,,是,,,,是
+S103,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI短剧 / AI漫剧主编（小说写手）,沁颜氏,40-70K,广州·番禺区·钟村,是,,,是,,,,是
+S104,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI短剧 / 电影导演/编导,金角财经,10-15K,广州·番禺区·汉溪,是,,,是,,,,是
+S105,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI短剧/AI漫剧编剧（创意故事）,天机智投,13-19K,广州·海珠区·琶洲,是,,,是,,,,是
+S106,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI短剧/AI漫剧编剧（原创故事）,天机智投,13-20K,广州·海珠区·琶洲,是,,,是,,,,是
+S107,/workspace/boss-apply/boss-gz-AI短剧-list-top-2026-11-26.png,广州,AI短剧,AI短剧、电影·导演/编导,创娱传媒,10-15K,广州·番禺区·南村,是,,,是,,,,是
+S108,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,AI视频制作,南京剧鲸,8-13K,南京·建邺区·西善桥,是,,,是,,,,是
+S109,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,高薪AIGC视频制作/短剧方向,中中影视,8-12K·13薪,南京,是,,,是,,,,是
+S110,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,AI数字人,南京星河璀璨文化传媒,10-15K,南京·建邺区·江东,是,,,是,,,,是
+S111,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,AI漫剧制作 / AI短视频剪...,大神网络科技,100-200元/时,南京·建邺区·江东,是,按时,标题截断,是,,,,否
+S112,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,AI产品视频制作,巨鼎传媒,6-11K,南京·建邺区,是,,地址截断,是,,,,是
+S113,/workspace/boss-apply/boss-nj-aivideo-制作-list-top-2026-11-26.png,南京,AI视频制作,AI视频制作/AI漫剧制作,南京天天互娱科技有限公司,4-7K,南京·建邺区·江东,是,,,是,,,,是
+S114,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,AI编导/AI制作/AI短剧,南京巨鲨网络科技,10-15K,南京·浦口区·江浦,是,,,否,boss-bj-AI短剧-list-2026-11-26.png,,,否(重复)
+S115,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,ai短剧,辽宁巨龙,5-10K,营口·老边区,是,卡片城市非南京,地址截断,是,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否
+S116,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非南京,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S117,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山·新华区,是,卡片城市非南京,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S118,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,短视频剪辑 AI短剧,湖北冰点娱乐有限公司,10-15K,孝感·孝南区·玉泉路,是,卡片城市非南京,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S119,/workspace/boss-apply/boss-nj-AI短剧-list-top-2026-11-26.png,南京,AI短剧,AI短剧 零零后助手6K,收米吧,5-8K,南昌·西湖区,待核,助手岗;卡片城市非南京,地址截断,是,boss-dg-AI短剧-list-top-2026-11-26.png,,,待核
+S120,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,AI视频制作,峰学蔚来,8-13K·13薪,苏州·吴中区·郭巷,是,,,是,,,,是
+S121,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,AI视频生成师,点众科技,5-10K,苏州·苏州工业园,是,,地址截断,是,,,,是
+S122,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,AI漫剧制作师（线上/远程·兼职/专...,苏州德可森有限公司,5-7K,苏州·昆山市·开发区,是,兼职/远程,标题截断,是,,,,否
+S123,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,ai视频制作,苏州阁拓数字文化,5-10K,苏州·昆山市·玉山,是,,,是,,,,是
+S124,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,AI GEO（豆包）数字销售（无绩效...,苏州好账本财税,6-11K,苏州·吴中区·木渎,否,销售,标题截断,是,,,,否
+S125,/workspace/boss-apply/boss-suzhou-aivideo-制作-list-top-2026-11-26.png,苏州,AI视频制作,AI广告数字销售,一网推,8-13K,苏州·吴中区·木渎,否,销售,,是,,,,否
+S126,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,ai短剧 获客7000无责底薪+提成高...,大贸贸源集团,15-30K,苏州·姑苏区·枫桥,否,获客销售,标题地址截断,是,,,,否
+S127,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,ai短剧 获客 7000无责底薪+提成...,大贸贸源集团,15-30K,苏州·姑苏区·枫桥,否,获客销售;与上卡近似重复,标题截断,是,boss-suzhou-AI短剧-list-top-2026-11-26.png,,,否
+S128,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,ai短剧 获客 7000无责底薪+提成...,大贸贸源集团,15-30K,苏州·姑苏区·彩香,否,获客销售,标题截断,否,boss-suzhou-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S129,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,ai短剧 获客 7000无责底薪+提成...,大贸贸源集团,10-15K,苏州·姑苏区·彩香,否,获客销售,标题截断,是,,,,否
+S130,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,AI短剧,苏州亿工体建筑装...,8-13K,苏州,是,,公司名截断,是,,,,是
+S131,/workspace/boss-apply/boss-suzhou-AI短剧-list-top-2026-11-26.png,苏州,AI短剧,ai短剧 制作副总监,蓝海彤翔,15-20K,苏州·虎丘区·科技城,是,,,是,,Boss30疑似重叠:苏州创意云网络科技有限公司|ai短剧 制作副总监|15-20K(公司名不一致),,是
+S132,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,ai漫剧制作专员（可接受小白）,凝湖传媒有限公司,5-10K,合肥·包河区·东流路,是,,,是,,,,是
+S133,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,AI视频制作+可小白+免费上岗培训+...,飞拓公司,5-8K,合肥·瑶海区·三十头,是,,标题截断,是,,,,是
+S134,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,AI短剧制作师,合肥展倍阳科技,4-6K,合肥·包河区·屯溪路,是,,,是,,,,是
+S135,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,合肥）AI智能登记 8k+双休-下午5...,广州众险行科技信息,13-16K,合肥·蜀山区,否,智能登记非视频制作,标题地址截断,是,,,,否
+S136,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,ai 短剧制作工程师（接受无经验）,中安亿美,5-10K,合肥·包河区·东流路,是,,,是,,,,是
+S137,/workspace/boss-apply/boss-hf-aivideo-制作-list-top-2026-11-26.png,合肥,AI视频制作,ai短剧制作,辽腾贸易,3-5K,合肥·包河区·屯溪路,是,,,是,,,,是
+S138,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,AI短剧/短视频-制片人,合肥晨程徽影科技,5-8K,合肥·庐阳区·双岗,是,,,是,,,,是
+S139,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,Ai漫剧/Ai短剧/Ai制作/Ai编剧等 双休,银企云营销,5-10K,合肥·蜀山区·桃花,是,,,是,,,,是
+S140,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非合肥,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S141,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,ai短剧,辽宁巨龙,5-10K,营口·老边区,是,卡片城市非合肥,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S142,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,ai短剧 获客7000无责底薪+提成高...,大贸赞源集团,15-30K,苏州·姑苏区,否,获客销售;卡片城市非合肥,标题地址截断,是,,,,否
+S143,/workspace/boss-apply/boss-hf-AI短剧-list-top-2026-11-26.png,合肥,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山·新华区,是,卡片城市非合肥,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S144,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,AI视频制作,珠海市投稿科技,10-15K,珠海·香洲区·前山,是,,,是,,,,是
+S145,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,ai训练师-运营/数据分析/...,深圳可可拉商业服务,250-300元/时,珠海·香洲区·横琴,否,训练师;按时,标题截断,是,,,,否
+S146,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,AI漫剧视频制作,北京七波科技有限公司,5-7K,珠海·香洲区·横琴,是,,,是,,,,是
+S147,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,AI漫剧视频制作,北京纬致科技,4-6K,珠海·香洲区·横琴,是,,,是,,,,是
+S148,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,AI短剧制作,广东青禾泱泱文化传媒,4-8K,珠海·香洲区·拱北,是,,,是,,,,是
+S149,/workspace/boss-apply/boss-zh-aivideo-制作-list-top-2026-11-26.png,珠海,AI视频制作,AI漫剧视频制作,派云科技,3-5K,珠海·香洲区·横琴,是,,,是,,,,是
+S150,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,AI短剧,网盛科技,3-8K,珠海·香洲区·吉大,是,,,是,,,,是
+S151,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非珠海,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S152,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,ai短剧,辽宁巨龙,5-10K,营口·老边区,是,卡片城市非珠海,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S153,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山·新华区,是,卡片城市非珠海,地址截断,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S154,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,ai短剧 获客7000无责底薪+提成高...,大贺资源集团,15-30K,苏州·姑苏区,否,获客销售;卡片城市非珠海,标题地址截断,是,,,,否
+S155,/workspace/boss-apply/boss-zh-AI短剧-list-top-2026-11-26.png,珠海,AI短剧,短视频剪辑 AI短剧,湖北冰点娱乐有限公司,10-15K,孝感·孝南区·玉泉路,是,卡片城市非珠海,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-fs-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S156,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,AI智能机器人训练,广州臻逸电子商务,,东莞·长安镇·长安路,否,机器人训练非视频制作,标薪反爬未渲染,是,,,,否
+S157,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,ai训练师-运营/数据分...,深圳可可拉商业服务,,东莞·长安镇·松佛,否,训练师;疑似按时,标薪反爬未渲染;标题截断,是,,,,否
+S158,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,ai训练师,东莞市石排兆康信...,,东莞·石排镇,否,训练师,标薪反爬未渲染;公司地址截断,是,,,,否
+S159,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,AI视频制作师,东莞市妮妮品牌管理,,东莞·东城街道,是,,标薪反爬未渲染;地址截断,是,,,,是
+S160,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,AI漫剧剪辑,东莞数漫光影文化传媒,,东莞·虎门镇,是,疑似按时(列表显示元/时样式),标薪反爬未渲染;地址截断,是,,,,否
+S161,/workspace/boss-apply/boss-dg-aivideo-制作-list-top-2026-11-26.png,东莞,AI视频制作,AI视频制作 / AIGC短视频制作,东莞宜峰文化传媒,,东莞·寮步镇,是,,标薪反爬未渲染;地址截断,是,,,,是
+S162,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,ai短剧,辽宁巨龙,5-10K,营口·老边区,是,卡片城市非东莞,地址截断,否,boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S163,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠·龙子湖区,否,客服岗;卡片城市非东莞,地址截断,否,boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S164,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山·新华区,是,卡片城市非东莞,地址截断,否,boss-fs-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S165,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,ai短剧 获客7000无责底薪+提成高...,大贸资源集团,15-30K,苏州·姑苏区·枫桥,否,获客销售;卡片城市非东莞,标题地址截断,是,boss-fs-AI短剧-list-top-2026-11-26.png,,,否
+S166,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,AI短剧 零零后助手6K,收米吧,5-8K,南昌·西湖区,待核,助手岗;卡片城市非东莞,地址截断,否,boss-nj-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S167,/workspace/boss-apply/boss-dg-AI短剧-list-top-2026-11-26.png,东莞,AI短剧,短视频剪辑 AI短剧,湖北冰点娱乐有限公司,10-15K,孝感·孝南区·玉泉路,是,卡片城市非东莞,,否,boss-fs-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S168,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,时间灵活自由+内容简单互动聊天为...,广州幕娱传媒有限公司,8-15K,东莞·厚街镇·河田,否,互动聊天非视频制作,标题截断,是,,,,否
+S169,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,AIGC 视觉生成师（AI生图方向）,百颜科技,6-10K,东莞·大朗镇·松山湖,否,生图方向非视频,,是,,,,否
+S170,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,AIGC视觉设计师（电商/服装）,九二九零,6-10K,东莞·虎门镇·博美,否,视觉设计非视频制作,,是,,,,否
+S171,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,AIGC视频制作,徽素视界,4-6K,东莞·东城街道,是,,地址截断,是,,,,是
+S172,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,AIGC视频生成师,东莞未来数字传媒,200-300元/天,东莞·南城街道,是,按天/实习样式(4天/周·3个月),地址截断,是,,,,否
+S173,/workspace/boss-apply/boss-dg-AIGC内容-list-top-2026-11-26.png,东莞,AIGC内容,影视策划总监8000+,广东中鑫视界文化发展,10-15K,东莞·南城街道,待核,策划总监未标明AI视频,地址截断,是,,,,待核
+S174,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,佛山ai漫剧制作师,佛山市幸福糖科技,,佛山·禅城区·南庄,是,,标薪反爬未渲染,是,,,,是
+S175,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,AIGC短视频制作师 / AI数字人...,四会市晋固珠宝,,佛山·南海区·桂城,是,,标薪反爬未渲染;标题截断;公司可能与Boss30昔圆同卡,是,,Boss30重叠:四会市昔圆珠宝有限责任公司|AIGC短视频制作师 / AI数字人视频专员|20-30K,,是
+S176,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,AI视频制作【AI漫剧 | 电商信息...,天源传媒,,佛山·顺德区·容桂,是,,标薪反爬未渲染;标题截断,是,,,,是
+S177,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,AI视频制作,美的,,佛山·顺德区·北滘,是,,标薪反爬未渲染,是,,,,是
+S178,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,AI短视频创作 / AI视频制作,厨味宫食品公司,,佛山·南海区·西樵,是,,标薪反爬未渲染,是,,,,是
+S179,/workspace/boss-apply/boss-fs-aivideo-制作-list-top-2026-11-26.png,佛山,AI视频制作,AI视频采集 (佛山),仰望星光通讯,,佛山·顺德区·龙江,否,视频采集非制作,标薪反爬未渲染,是,,,,否
+S180,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,AI短剧,分布式,7-8K,佛山·南海区·桂城,是,,,是,,,,是
+S181,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,AI短剧//待遇~客服岗//7800+住宿,汇通金科,8-13K,蚌埠,否,客服岗;卡片城市非佛山,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-hz-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S182,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,ai短剧,辽宁巨龙,5-10K,营口,是,卡片城市非佛山,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S183,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,ai短剧 获客7000无责底薪+提成高...,大贸资源集团,15-30K,苏州,否,获客销售;卡片城市非佛山,标题截断,否,boss-dg-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S184,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,短视频剪辑 AI短剧,湖北冰点娱乐有限公司,10-15K,孝感,是,卡片城市非佛山,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
+S185,/workspace/boss-apply/boss-fs-AI短剧-list-top-2026-11-26.png,佛山,AI短剧,AI短剧 抽卡剪辑师 高薪招聘,郑州日新阅益,4-6K,平顶山,是,卡片城市非佛山,,否,boss-dg-AI短剧-list-top-2026-11-26.png;boss-hf-AI短剧-list-top-2026-11-26.png;boss-nj-AI短剧-list-top-2026-11-26.png;boss-sz-AI短剧-list-top-2026-11-26.png;boss-zh-AI短剧-list-top-2026-11-26.png,,,否(重复)
