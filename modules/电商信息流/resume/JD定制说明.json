@@ -1,15 +1,8 @@
 {
-  "representative_jd": "北京欢忻网络 / AviaGames · AI广告制作剪辑师 · 15-25K · 北京朝阳",
-  "source": "aivideo-raw/progress.json 2026-11-26",
-  "jd_focus": [
-    "AI素材角色场景镜头",
-    "可灵/即梦/Runway等工作流",
-    "海外广告审美",
-    "效率"
-  ],
-  "gaps_not_fabricated": [
-    "3年以上信息流经验",
-    "爆款投放数据",
-    "海外游戏广告案例"
-  ]
+  "module": "电商/信息流",
+  "representative_jd": "北京欢忻网络科技有限公司 / AviaGames · AI广告制作剪辑师 · 15-25K · 北京朝阳",
+  "source": "/workspace/boss-apply/aivideo-raw/progress.json seq 3（2026-11-26 采集原文）",
+  "process": "求职执行规范 skill-1796360989330 → 按 JD 优化流程（/home/box/agent-data/workflows/jd/SKILL.md，源自 coinluu/resume-jd-optimizer-cn）→ ASu 模板出件",
+  "record": "JD定制过程-电商信息流.md",
+  "revised_at": "2026-12-11 Asia/Shanghai"
 }

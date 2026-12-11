@@ -1,15 +1,8 @@
 {
-  "representative_jd": "报告品牌宣传片典型JD + 柯莱特 AI视频制作-外包短期项目 15-20K",
-  "source": "分类报告品牌节 + batch-2026-12-04-0602",
-  "jd_focus": [
-    "审美/镜头",
-    "品牌调性",
-    "宣传片/TVC",
-    "全流程"
-  ],
-  "gaps_not_fabricated": [
-    "客户提案交付",
-    "官方委托项目",
-    "GMV"
-  ]
+  "module": "品牌宣传片",
+  "representative_jd": "报告典型 JD【AI 视频制作-品牌创意｜20-50k·14 薪】+ 品牌宣传片类要求统计（审美/镜头语言、品牌调性、宣传片/TVC、全流程）",
+  "source": "/workspace/boss-apply/market-research/AI视频高薪岗位-按业务类型分类-2026-12-04.txt 第 2 节",
+  "process": "求职执行规范 skill-1796360989330 → 按 JD 优化流程（/home/box/agent-data/workflows/jd/SKILL.md，源自 coinluu/resume-jd-optimizer-cn）→ ASu 模板出件",
+  "record": "JD定制过程-品牌宣传片.md",
+  "revised_at": "2026-12-11 Asia/Shanghai"
 }
