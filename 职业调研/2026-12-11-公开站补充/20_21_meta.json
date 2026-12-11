@@ -1,0 +1,33 @@
+{
+  "outbound_ai_raw": 385,
+  "verified": 381,
+  "rejected": 4,
+  "deduped": 376,
+  "overlap_with_existing": 3,
+  "new_for_21": 373,
+  "total_21": 671,
+  "titles_21": 402,
+  "titles_19": 179,
+  "total_19": 298,
+  "prod_eng_deduped": 5,
+  "hf_top10": [
+    "AI视频制作",
+    "AI漫剧制作师",
+    "AI视频生成师",
+    "AI漫剧制作",
+    "AI短剧",
+    "AI短剧制作",
+    "AI短视频制作",
+    "AIGC视频制作",
+    "AI漫剧编剧",
+    "AI短视频编导"
+  ],
+  "spot_checks": 10,
+  "overlap_breakdown": {
+    "new": 373,
+    "overlap": 3,
+    "with_附件76": 1,
+    "with_截图18": 1,
+    "with_Boss30": 1
+  }
+}

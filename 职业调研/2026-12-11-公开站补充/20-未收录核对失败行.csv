@@ -1,0 +1,5 @@
+﻿date,company,role,city,salary,source_file,source_line,reject_reason
+2026-10-21,韩麦朵,AI短剧,杭州,7-12K,zhipin-send-log.md,5,missing_file
+2026-10-21,唯心,AI漫剧制作和短剧剪辑,深圳,6-10K,zhipin-send-log.md,6,missing_file
+2026-10-21,宽泊创想,AI短剧制作,,,zhipin-send-log.md,7,missing_file
+2026-10-21,川崎运动,AIGC剪辑师,,,zhipin-send-log.md,8,missing_file
